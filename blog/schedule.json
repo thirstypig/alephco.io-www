@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24",
+  "generated": "2026-12-01",
   "posts": [
     {
       "slug": "fcc-equipment-authorization-for-electronics-importers",
@@ -166,11 +166,10 @@
     {
       "slug": "supplier-declarations-that-hold-up-in-an",
       "title": "Supplier declarations that hold up in an audit",
-      "status": "planned",
-      "targetDate": "2026-11-30",
+      "status": "published",
+      "publishedDate": "2026-11-30",
       "image": "/img/blog/supplier-declarations-that-hold-up-in-an.png",
-      "url": "https://www.alephco.io/blog/supplier-declarations-that-hold-up-in-an.html",
-      "draft": true
+      "url": "https://www.alephco.io/blog/supplier-declarations-that-hold-up-in-an.html"
     },
     {
       "slug": "mocra-for-cosmetics-importers-registration-and-listing",
