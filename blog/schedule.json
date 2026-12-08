@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-08",
   "posts": [
     {
       "slug": "fcc-equipment-authorization-for-electronics-importers",
@@ -157,11 +157,10 @@
     {
       "slug": "total-organic-fluorine-testing-when-you-need",
       "title": "Total organic fluorine testing: when you actually need it",
-      "status": "planned",
-      "targetDate": "2026-12-07",
+      "status": "published",
+      "publishedDate": "2026-12-07",
       "image": "/img/blog/total-organic-fluorine-testing-when-you-need.png",
-      "url": "https://www.alephco.io/blog/total-organic-fluorine-testing-when-you-need.html",
-      "draft": true
+      "url": "https://www.alephco.io/blog/total-organic-fluorine-testing-when-you-need.html"
     },
     {
       "slug": "supplier-declarations-that-hold-up-in-an",

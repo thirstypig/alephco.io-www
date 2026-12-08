@@ -5,7 +5,7 @@ date: 2026-12-07
 slug: total-organic-fluorine-testing-when-you-need
 keywords: [total organic fluorine, TOF testing, total fluorine, PFAS testing, rebuttable presumption, PFAS screening, importer compliance]
 sources: [https://app.leg.wa.gov/WAC/default.aspx?cite=173-337, https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/04/EXHIBIT-A-20.13.2-NMAC-FINAL.pdf, https://www.revisor.mn.gov/statutes/cite/116.943]
-draft: true
+draft: false
 ---
 
 "Should we do TOF testing?" is the second question importers ask us about PFAS, right after
